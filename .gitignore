@@ -1,0 +1,12 @@
+# Do not commit proprietary firmware / boot / LK images or archives
+*.bin
+*.img
+*.zip
+*.tar
+*.gz
+*.xz
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.DS_Store

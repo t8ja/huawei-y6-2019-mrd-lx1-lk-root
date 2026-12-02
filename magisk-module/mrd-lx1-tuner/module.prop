@@ -1,0 +1,6 @@
+id=mrd-lx1-tuner
+name=Huawei Y6 2019 (MRD-LX1) eMMC & VM Tuner
+version=v1.0
+versionCode=1
+author=t8ja
+description=Persistent eMMC I/O scheduler (noop), VM tuning, and boot fstrim for MT6761 / 2 GB RAM EMUI 9.1 (preserves stock 1 GB LZ4 zRAM and schedplus governor).
